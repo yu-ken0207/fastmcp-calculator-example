@@ -1,8 +1,8 @@
-# FastMCP Calculator Example
+# Secure MCP Server Example
 
 **English** | [繁體中文](README.zh-TW.md)
 
-[![Tests](https://github.com/yu-ken0207/fastmcp-calculator-example/actions/workflows/test.yml/badge.svg)](https://github.com/yu-ken0207/fastmcp-calculator-example/actions/workflows/test.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![Tests](https://github.com/yu-ken0207/secure-mcp-server-example/actions/workflows/test.yml/badge.svg)](https://github.com/yu-ken0207/secure-mcp-server-example/actions/workflows/test.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
 A small calculator MCP server built with FastMCP that shows how to expose an MCP server on a private network safely: API key or bearer token auth, Host / Origin / client IP allowlists (proxy-aware), and a JSONL audit log with a trace ID for every tool call. Includes client setup for Claude Desktop and Codex and an Nginx HTTPS reverse proxy example.
 

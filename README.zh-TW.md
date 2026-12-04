@@ -1,8 +1,8 @@
-# FastMCP Calculator Example
+# Secure MCP Server Example
 
 [English](README.md) | **繁體中文**
 
-[![Tests](https://github.com/yu-ken0207/fastmcp-calculator-example/actions/workflows/test.yml/badge.svg)](https://github.com/yu-ken0207/fastmcp-calculator-example/actions/workflows/test.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![Tests](https://github.com/yu-ken0207/secure-mcp-server-example/actions/workflows/test.yml/badge.svg)](https://github.com/yu-ken0207/secure-mcp-server-example/actions/workflows/test.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
 一個計算機 MCP server 範例（FastMCP），示範怎麼在內網安全地開放 MCP server：API key 或 bearer token 驗證、Host／Origin／來源 IP 白名單（支援反向代理），每次呼叫工具都留下一筆帶追蹤編號的 JSONL 稽核紀錄。也附上 Claude Desktop、Codex 的連線設定和 Nginx HTTPS 反向代理範例。
 
