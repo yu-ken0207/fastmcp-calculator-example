@@ -6,6 +6,10 @@
 
 A small calculator MCP server built with FastMCP that shows how to expose an MCP server on a private network safely: API key or bearer token auth, Host / Origin / client IP allowlists (proxy-aware), and a JSONL audit log with a trace ID for every tool call. Includes client setup for Claude Desktop and Codex and an Nginx HTTPS reverse proxy example.
 
+![The server turns away a request without a key and one with the wrong Host, answers a tool call made with a token, and logs it](docs/demo.gif)
+
+<sub>Without a key, or with a Host that is not on the allowlist, the request is turned away. With a token, `fastmcp call` gets the answer, and the audit log has the call under the same trace ID. Uses the settings from [Local setup and start](#local-setup-and-start).</sub>
+
 Tools:
 
 - `add(a, b)`

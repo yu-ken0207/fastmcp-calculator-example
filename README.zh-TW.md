@@ -6,6 +6,10 @@
 
 一個計算機 MCP server 範例（FastMCP），示範怎麼在內網安全地開放 MCP server：API key 或 bearer token 驗證、Host／Origin／來源 IP 白名單（支援反向代理），每次呼叫工具都留下一筆帶追蹤編號的 JSONL 稽核紀錄。也附上 Claude Desktop、Codex 的連線設定和 Nginx HTTPS 反向代理範例。
 
+![沒帶金鑰和 Host 不對的請求被擋下，帶 token 呼叫工具拿到結果，並留下稽核紀錄](docs/demo.gif)
+
+<sub>沒帶金鑰、或 Host 不在白名單裡，請求會被擋下；帶 token 用 `fastmcp call` 才拿得到結果，稽核紀錄裡也有同一個追蹤編號。用的是[本機設定與啟動](#本機設定與啟動)那組設定。</sub>
+
 提供的工具：
 
 - `add(a, b)`
